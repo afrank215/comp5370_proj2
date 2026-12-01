@@ -6,7 +6,7 @@ static int g_uninitialized;
 static const char *g_tag = "BIN_STRUCT_CHECK";
 static const int g_lut[6] = {3, 9, 15, 21, 27, 33};
 
-static int dead_unused_helper(int x) {
+static int __attribute__((unused)) dead_unused_helper(int x) {
     return (x * 12345) ^ 0xDEADBEEF;
 }
 
