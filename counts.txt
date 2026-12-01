@@ -1,0 +1,23 @@
+== bin/binary_structure_O0
+     8 dead_unused_helper
+    57 main
+== bin/binary_structure_O2
+    30 main
+== bin/control_flow_O0
+    75 classify_mode
+    79 main
+== bin/control_flow_O2
+   101 main
+== bin/data_ops_O0
+    80 main
+== bin/data_ops_O2
+    88 main
+== bin/function_calls_O0
+     7 add_bias
+    21 countdown_sum
+    49 main
+    10 scale_val
+== bin/function_calls_O2
+     4 add_bias
+    48 main
+     4 scale_val
